@@ -1,0 +1,28 @@
+name: blind phone pictures
+on:
+  push:
+    branches: [chengchuan]
+    paths: [.github/workflows/blind-shot.yml, .github/shots/**]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  shot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: gh run download 51281460193 -R ${{ github.repository }} -n android -D dl
+        env: { GH_TOKEN: "${{ github.token }}" }
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          profile: pixel_6
+          script: bash .github/shots/phone.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: phone-shots, path: shots }
