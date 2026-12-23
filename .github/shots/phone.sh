@@ -24,5 +24,6 @@ done
 for t in '我的|设置|Me|Settings' '关于.*|About.*'; do tap "$(ls -t shots/*.xml | head -1)" "$t"; snap tab-$(echo "$t" | md5sum | cut -c1-4) 4; done
 adb shell cmd uimode night yes; adb shell am force-stop $PKG; adb shell monkey -p $PKG -c android.intent.category.LAUNCHER 1; snap 6-dark 15
 adb shell cmd locale set-app-locales $PKG --locales en-US; adb shell am force-stop $PKG; adb shell monkey -p $PKG -c android.intent.category.LAUNCHER 1; snap 7-english 15
-adb shell input keyevent 3; adb shell input swipe 540 1800 540 300; snap 8-launcher 4
+adb shell cmd uimode night no; adb shell cmd locale set-app-locales $PKG --locales zh-CN; adb shell am force-stop $PKG; adb shell monkey -p $PKG -c android.intent.category.LAUNCHER 1; snap 8-chinese 15
+adb shell input keyevent 3; sleep 3; adb shell input swipe 540 2000 540 200 300; snap 9-drawer 5
 true
