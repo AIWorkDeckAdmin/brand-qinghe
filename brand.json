@@ -76,7 +76,7 @@
           "zh": "中华人民共和国内地法律",
           "en": "the laws of mainland China"
         },
-        "crossBorderConsent": true
+        "crossBorderConsent": false
       }
     }
   },
