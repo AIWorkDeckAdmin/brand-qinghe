@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "chengchuan",
+  "name": {
+    "full": "澄川案卷台",
+    "short": "澄川案卷台",
+    "ascii": "ChengchuanDesk",
+    "locales": {
+      "en-US": {
+        "full": "Chengchuan Desk",
+        "short": "Chengchuan Desk"
+      }
+    }
+  },
+  "company": {
+    "legalName": {
+      "zh": "澄川法务科技有限公司",
+      "en": "Chengchuan Legal Technology Ltd"
+    },
+    "shortName": {
+      "zh": "澄川法务科技有限公司",
+      "en": "Chengchuan Legal Technology Ltd"
+    },
+    "copyrightHolder": "Chengchuan Legal Technology Ltd",
+    "registrationNo": "91310000MA1CC0000X",
+    "registrationLabel": {
+      "zh": "统一社会信用代码",
+      "en": "Unified Social Credit Code"
+    },
+    "registeredAddress": {
+      "zh": "测试市澄川路 8 号",
+      "en": "No. 8 Chengchuan Road, Test City"
+    }
+  },
+  "contact": {
+    "supportEmail": "support@chengchuan.example"
+  },
+  "sites": {
+    "default": "cn",
+    "cn": {
+      "enabled": true,
+      "displayName": {
+        "zh": "澄川案卷台",
+        "en": "Chengchuan Desk"
+      },
+      "contactEmail": "support@chengchuan.example",
+      "web": {
+        "origin": "https://www.chengchuan.example",
+        "aliases": [
+          "https://chengchuan.example"
+        ]
+      },
+      "hosts": {
+        "account": "https://www.chengchuan.example",
+        "registry": "https://www.chengchuan.example/api/registry",
+        "telemetry": "https://www.chengchuan.example/api/telemetry",
+        "packs": [
+          "https://www.chengchuan.example/plugin-packs"
+        ],
+        "accountPage": "https://www.chengchuan.example/zh/account",
+        "cloudBackend": "https://addin.chengchuan.example",
+        "feedbackIngest": "https://addin.chengchuan.example/api/feedback/ingest",
+        "caseLibrary": "https://case.chengchuan.example",
+        "downloads": "https://www.chengchuan.example"
+      },
+      "filing": {
+        "icp": "京ICP备00000000号-1"
+      },
+      "legal": {
+        "textsDir": "legal/cn",
+        "forum": {
+          "zh": "北京仲裁委员会",
+          "en": "Beijing Arbitration Commission"
+        },
+        "governingLaw": {
+          "zh": "中华人民共和国内地法律",
+          "en": "the laws of mainland China"
+        },
+        "crossBorderConsent": true
+      }
+    }
+  },
+  "update": {
+    "enabled": true,
+    "manifestUrls": {
+      "default": [
+        "https://www.chengchuan.example/update/desktop/manifest.json"
+      ]
+    },
+    "publicKey": "keys/update.pub.pem",
+    "majorDownloadPage": "https://www.chengchuan.example"
+  },
+  "trust": {
+    "registryKeys": [
+      "keys/registry.pub.pem"
+    ],
+    "trialCodeKey": null
+  },
+  "ids": {
+    "dataDirName": ".chengchuan",
+    "ports": [
+      26545,
+      26645,
+      26745
+    ],
+    "urlScheme": null,
+    "documentAiAuthor": "澄川案卷台 AI",
+    "totpIssuer": "澄川案卷台",
+    "desktop": {
+      "appId": "example.chengchuan.chengchuan.desktop",
+      "packageName": "chengchuan-desktop",
+      "winProgId": "example.chengchuan.chengchuan.desktop.Document",
+      "artifactBaseName": "Chengchuan-Desk"
+    },
+    "office": {
+      "addinId": "d141818e-063b-4d59-9a15-3a8f01208a85",
+      "wpsAddinName": "chengchuan"
+    },
+    "ios": {
+      "teamId": "ABCDE12345",
+      "bundleId": "example.chengchuan.chengchuan.mobile"
+    },
+    "android": {
+      "applicationIdCn": "example.chengchuan.chengchuan.mobile.cn",
+      "wxpayAppId": "",
+      "signingKeyAlias": "chengchuan"
+    },
+    "miniprogram": {
+      "appId": "wx0000000000000000"
+    }
+  },
+  "messaging": {
+    "sms": {
+      "signName": "澄川法务",
+      "templateCode": "SMS_000000000"
+    },
+    "mail": {
+      "fromName": "澄川案卷台"
+    }
+  },
+  "assets": {
+    "logo": {
+      "mark": "logo/mark.png",
+      "lockup": "logo/lockup.png",
+      "lockupOnDark": "logo/lockup-on-dark.png"
+    },
+    "appIcon": {
+      "desktop": "logo/app-icon-desktop.png",
+      "mobile": "logo/app-icon-mobile.png",
+      "androidForeground": "logo/android-foreground.png",
+      "androidBackground": "#5B3A6E",
+      "office": "logo/app-icon-office.png"
+    }
+  },
+  "features": {
+    "buildProfile": "standard",
+    "locales": [
+      "zh-CN",
+      "en-US"
+    ],
+    "darkMode": true,
+    "trialCodes": false,
+    "donations": false,
+    "openSourceCards": false,
+    "marketingContent": "none",
+    "baoqingtianRechargeHint": false,
+    "baoqingtianPointsBilling": false
+  }
+}

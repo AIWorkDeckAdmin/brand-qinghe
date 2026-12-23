@@ -1,0 +1,82 @@
+{
+  "version": "1.0.0",
+  "name": "Chengchuan Desk brand copy",
+  "copy": {
+    "edition": {
+      "zh": "专业版",
+      "en": "Pro"
+    },
+    "tagline": {
+      "zh": "让每一卷案子，条理分明",
+      "en": "Every matter file, clear as day",
+      "accent": {
+        "zh": "条理分明",
+        "en": "clear as day"
+      }
+    },
+    "lead": {
+      "zh": "材料、底稿与沟通记录归到同一个案卷里，需要时一问就到。",
+      "en": "Documents, drafts and messages live in one matter file, one question away."
+    },
+    "sources": [
+      {
+        "key": "document",
+        "zh": "Word 文档",
+        "en": "Word documents"
+      },
+      {
+        "key": "mail",
+        "zh": "邮件",
+        "en": "Email"
+      },
+      {
+        "key": "chat",
+        "zh": "微信与沟通",
+        "en": "Team conversations"
+      },
+      {
+        "key": "data",
+        "zh": "数据表",
+        "en": "Data tables"
+      },
+      {
+        "key": "recorder",
+        "zh": "录音笔",
+        "en": "Voice recorder"
+      },
+      {
+        "key": "phone",
+        "zh": "手机",
+        "en": "Mobile"
+      },
+      {
+        "key": "camera",
+        "zh": "相机",
+        "en": "Camera"
+      },
+      {
+        "key": "pdf",
+        "zh": "PDF 材料",
+        "en": "PDF files"
+      },
+      {
+        "key": "law",
+        "zh": "法规与案例库",
+        "en": "Legal research"
+      },
+      {
+        "key": "folder",
+        "zh": "案件文件夹",
+        "en": "Matter files"
+      }
+    ],
+    "sourcesCaption": {
+      "zh": "各类工作材料，集中在一处",
+      "en": "All kinds of work, in one place"
+    },
+    "valueStatement": {
+      "zh": "帮律师把案卷理清楚，把时间留给判断。",
+      "en": "Keep the file in order and your time for judgment."
+    }
+  }
+}
