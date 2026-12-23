@@ -153,6 +153,14 @@
   },
   "features": {
     "buildProfile": "standard",
+    "excludeServices": [
+      "pptx-service",
+      "mineru-service",
+      "kokoro-service"
+    ],
+    "excludePacks": [
+      "litigation-visual"
+    ],
     "locales": [
       "zh-CN",
       "en-US"
