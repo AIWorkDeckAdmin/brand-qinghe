@@ -71,12 +71,12 @@
       }
     ],
     "sourcesCaption": {
-      "zh": "十类单站来源",
-      "en": "Ten kinds of one-site input"
+      "zh": "各类工作材料，集中在一处",
+      "en": "All kinds of work, in one place"
     },
     "valueStatement": {
-      "zh": "缺的部分整句不显示",
-      "en": "What is absent leaves no gap"
+      "zh": "材料归位，判断归你",
+      "en": "Papers in order, judgment yours"
     }
   }
 }
