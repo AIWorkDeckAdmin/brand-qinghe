@@ -1,13 +1,11 @@
 ---
 name: legal-weekly-report
+display_name: 法务周报
 description: 根据本周处理过的文件，写一份给公司领导看的法务周报。
-license: 仅供本公司使用
-metadata:
-  version: "1.0.0"
-  author: 青禾法律科技
-  language: "zh-CN, en-US"
-  aiworkdeck-display-name: 法务周报
-  aiworkdeck-triggers: "法务周报, 写本周周报"
+version: 1.0.0
+author: 青禾法律科技
+languages: [zh-CN, en-US]
+triggers: [法务周报, 写本周周报]
 ---
 # 法务周报
 
