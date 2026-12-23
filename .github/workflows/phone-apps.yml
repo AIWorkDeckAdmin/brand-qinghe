@@ -1,0 +1,15 @@
+name: phone-apps
+on:
+  workflow_dispatch:
+    inputs:
+      version: { description: "版本号，例如 1.2.0", required: true }
+permissions:
+  contents: read
+jobs:
+  build:
+    uses: AIWorkDeckAdmin/aiworkdeck-mobile/.github/workflows/brand-build.yml@main
+    with:
+      brand_repo: ${{ github.repository }}
+      brand_ref: ${{ github.sha }}
+      brand_path: .
+      version: ${{ inputs.version }}
