@@ -26,6 +26,10 @@
     "registeredAddress": {
       "zh": "测试市青禾路1号",
       "en": "1 Qinghe Road, Testville"
+    },
+    "registrationLabel": {
+      "zh": "统一社会信用代码",
+      "en": "Unified Social Credit Code"
     }
   },
   "contact": {
